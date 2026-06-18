@@ -1,0 +1,15 @@
+# Prerequisites
+*.d
+*.o
+*.su
+
+# Folder-level ignores
+.idea/
+cmake-build-debug/
+cmake-build-release/
+build/
+
+# Hardware debugger logs
+*.stim
+*.log
+*.map
